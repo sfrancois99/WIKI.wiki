@@ -1,5 +1,5 @@
 # Welcome to the WIKI !
 
-[Angular/NodeJS/JavaScript](Angular)
+[Angular/NodeJS/JavaScript/TypeScript](Angular)
 
 [Java/Spring](Java)
