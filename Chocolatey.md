@@ -2,5 +2,5 @@
 
 ## 1. Instructions
 
-**choco search nodejs**
+**choco search nodejs**  
 **choco upgrade nodejs**
