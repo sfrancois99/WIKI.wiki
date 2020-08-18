@@ -1,4 +1,4 @@
-# Angular, NodeJS, JavaScript
+# Angular, NodeJS, JavaScript, TypeScript
 
 ## 1. NodeJS
 
