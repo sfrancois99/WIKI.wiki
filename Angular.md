@@ -2,8 +2,14 @@
 
 
 ## 1. Angular
+### 1.1 Installation
 1) installer NodeJS via Chocolatey  
 2) installer Angular Cli de façon globale : **npm install -g @angular/cli** ou **yarn global add @angular/cli**  
+
+
+### 1.2 Liens pour Angular
+https://blog.angular.io/  
+
 
 ## 2. NodeJS
 
