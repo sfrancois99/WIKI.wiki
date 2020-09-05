@@ -1,1 +1,0 @@
-Sidebar of sub page
