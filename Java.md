@@ -1,6 +1,7 @@
 # Java
 
 - [**JavaSE**](Java-JavaSE)  
+- [**Connaissances de bases pour les tests Java**](Java-Knowledge)  
 
 ## 2. Connaissances de bases pour les tests Java
 
