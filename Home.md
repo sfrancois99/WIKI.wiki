@@ -2,6 +2,8 @@
 
 [Angular/NodeJS/JavaScript/TypeScript](Angular)
 
-[Java/Spring](Java)
+[Java](Java)
+
+[Spring](Spring)
 
 [Chocolatey](Chocolatey)
