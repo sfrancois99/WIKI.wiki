@@ -20,7 +20,17 @@ Exemple : Si la visibilité de la méthode **redéfinie** (super-classe) est **p
 4- Attention! Le type de retour d'une méthode **redéfinissante** doit être le même que celui de la méthode **redéfinie** (super-classe).  
 
   
-## 2. Les bonnes pratiques
+## 2. Exemple Questions CodinGame
+
+Quel(s) type(s) primitif(s) existe(nt) en Java ?  
+* uint
+* bool
+* int <- réponse
+* float <- réponse
+
+
+  
+## 3. Les bonnes pratiques
 
 
 **[<<Home](Home) | [<Back](Java)**
