@@ -1,3 +1,4 @@
+**[<<Home](Home)**
 # Gestion de projet
 
 ## 1. Les 4 règles du développement informatique (Michael C. Kasten)
@@ -12,3 +13,5 @@
 2) Le management d’équipe
 3) L’intelligence collective
 4) Les pratiques d’ingénierie et de créativité
+
+**[<<Home](Home)**
