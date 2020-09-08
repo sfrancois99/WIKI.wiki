@@ -6,15 +6,18 @@
 Quel(s) type(s) primitif(s) existe(nt) en Java ?  
 * uint
 * bool
-* int <- réponse
-* float <- réponse
+* int <- bonne réponse
+* float <- bonne réponse
 
 ***
-Quel(s) type(s) primitif(s) existe(nt) en Java ?  
-* uint
-* bool
-* int <- réponse
-* float <- réponse
+Deux Objets égaux ont-ils le même hashcode ?  
+* OUI <- bonne réponse
+* NON
+
+***
+Est-ce une bonne pratique que d'attraper (catch)" Une RunTimeException (ou Exception, ou Throwable) ?  
+* OUI 
+* NON <- bonne réponse
 
 ***
 Coder la méthode reverse(str) qui permet d'inverser les caractères de la chaîne str.
