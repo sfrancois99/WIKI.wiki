@@ -13,6 +13,8 @@ https://blog.angular.io/
 
 
 ## 2. NodeJS
+- Connaitre la version de NodeJS installée : 
+`node -v`
 
 ## 3. Angular Cli
 https://www.npmjs.com/package/@angular/cli  
