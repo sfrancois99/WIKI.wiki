@@ -1,6 +1,6 @@
 # API, Web Services, REST
 
-**API : Application Programming Interface**
+## API : Application Programming Interface
 
 C'est simplement une façon de laisser les composants logiciels communiquer entre eux.
 
@@ -10,7 +10,7 @@ On la retrouve à différentes granularités :
 Une API peut être présente sous n'importe quelle forme. La seule chose à retenir est que c'est un moyen de communiquer avec un composant logiciel.
 La façon dont une API est implémentée n'a aucune importance.
 
-**Web Services**
+## Web Services
 
 Les Web Services sont un ensemble de règles et technologies qui permettent à 2 ou plusieurs composants sur le Web de communiquer entre eux.
 
