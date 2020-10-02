@@ -29,5 +29,6 @@ Une API REST est une API qui suit les règles de la spécification REST.
 - REST n'est pas nouveau, c'est un concept inventé par Roy Fielding.  
 - REST n'est pas une restriction, c'est faire les choses elles sont supposées être faites.  
 
+[Règles de la spécification REST](API-REST)
 
 **[<<Home](Home)**
