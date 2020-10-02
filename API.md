@@ -3,7 +3,7 @@
 **API : Application Programming Interface**
 
 C'est simplement une façon de laisser les composants logiciels communiquer entre eux.
-communication à un composant logiciel.
+
 On la retrouve à différentes granularités : 
 - Haut niveau, niveau application : C'est la couche externe qui permet de communiquer avec le logiciel (Web Services, lignes de commande).
 - Bas niveau, niveau objets : l'ensemble des méthodes et attributs publiques d'une classe ou d'un objet est appelée API.
