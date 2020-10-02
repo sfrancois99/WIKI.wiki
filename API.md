@@ -21,6 +21,13 @@ REST **API** = REST **Web Service**.
 
 Une API REST est une API qui suit les règles de la spécification REST.  
 
+## REST REpresentational State Transfert
+
+- En HTTP, on peut utiliser la méthode GET pour toutes sortes d'interactions.  
+- REST est une spécification qui dicte comment les systèmes distribués sur le Web doivent communiquer.  
+- REST est une façon d'implémenter et d'utiliser le protocole HTTP.  
+- REST n'est pas nouveau, c'est un concept inventé par Roy Fielding.  
+- REST n'est pas une restriction, c'est faire les choses elles sont supposées être faites.  
 
 
 **[<<Home](Home)**
