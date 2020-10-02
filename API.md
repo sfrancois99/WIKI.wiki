@@ -1,6 +1,7 @@
 # API, Web Services, REST
 
 **API : Application Programming Interface**
+
 C'est simplement une façon de laisser les composants logiciels communiquer entre eux.
 communication à un composant logiciel.
 On la retrouve à différentes granularités : 
