@@ -17,5 +17,10 @@ Les Web Services sont juste des APIs.
 Attention, toutes les APIs ne sont pas des Web Services.  
 REST **API** = REST **Web Service**.
 
+## API REST ou Web Service REST
+
+Une API REST est une API qui suit les règles de la spécification REST.  
+
+
 
 **[<<Home](Home)**
