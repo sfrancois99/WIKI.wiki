@@ -12,4 +12,6 @@ La façon dont une API est implémentée n'a aucune importance.
 
 **Web Services**
 
+Les Web Services sont un ensemble de règles et technologies qui permettent à 2 ou plusieurs composants sur le Web de communiquer entre eux.
+
 **[<<Home](Home)**
