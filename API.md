@@ -12,9 +12,9 @@ La façon dont une API est implémentée n'a aucune importance.
 
 ## Web Services
 
-Les Web Services sont un ensemble de règles et technologies qui permettent à 2 ou plusieurs composants sur le Web de communiquer entre eux.
-Les Web Services sont juste des APIs.
-Attention, toutes les APIs ne sont pas des Web Services.
+Les Web Services sont un ensemble de règles et technologies qui permettent à 2 ou plusieurs composants sur le Web de communiquer entre eux.  
+Les Web Services sont juste des APIs.  
+Attention, toutes les APIs ne sont pas des Web Services.  
 REST **API** = REST **Web Service**.
 
 
