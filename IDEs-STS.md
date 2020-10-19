@@ -2,7 +2,7 @@
 
 # Spring Tool Suite
   
-# Raccourcis dans Eclipse #
+# 1. Raccourcis dans Eclipse
 
 Raccourcis dans Eclipse : ***Windows->Preferences->General->Keys***  
 Lien utile : https://dzone.com/articles/effective-eclipse-shortcut-key  
@@ -33,7 +33,7 @@ Lien utile : https://dzone.com/articles/effective-eclipse-shortcut-key
 - Lancer les tests JUnit : **ALT + SHIFT + X** puis "**T**"  
 - Lancer les tests JUnit en **Débogage** : **ALT + SHIFT + D** puis "**T**"  
     
-# Configuration/Preferences de STS #
+# 2. Configuration/Preferences de STS
     
 ## 1. Formatage automatique du code et organisation des imports à la sauvegarde
     
@@ -49,6 +49,20 @@ Lien utile : https://dzone.com/articles/effective-eclipse-shortcut-key
         
 ![Coloration_Syntaxique](https://user-images.githubusercontent.com/13339722/96517806-e5ba7400-1269-11eb-825c-faadef3a2a3a.png)
     
+# 3. Plugins
+    
+## 1. Test, JUnit
+  
+- Ajouter le plugin **MoreUnit**.  
+    
+
+## 2. LOMBOK
+  
+- Ne pas ajouter le plugin **LOMBOK**.  
+  
+## 3. SQL
+  
+- Ajouter le plugin **SQL Editor**.  
 
 
 **[<Back](IDEs) | [<<Home](Home)**
