@@ -31,4 +31,5 @@ Une API REST est une API qui suit les règles de la spécification REST.
 
 [Règles de la spécification REST](Web-API-REST)
 
-**[<<Home](Home)**
+
+**[<Back](Web) | [<<Home](Home)**
