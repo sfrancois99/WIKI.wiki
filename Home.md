@@ -14,4 +14,6 @@
 
 [Chocolatey](Chocolatey)
 
+[Gestion du versionning](VersionningManagement)
+
 [Gestion de projet](ProjectManagement)
