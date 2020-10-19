@@ -6,8 +6,6 @@
 
 [Spring](Spring)
 
-[API, REST, Web services](API)
-
 [Web](Web)
 
 [Persistance, ORM, Bases de données](Persistance)
