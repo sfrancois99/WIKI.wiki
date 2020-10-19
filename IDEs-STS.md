@@ -6,7 +6,12 @@
 
 Raccourcis dans Eclipse : ***Windows->Preferences->General->Keys***  
 Lien utile : https://dzone.com/articles/effective-eclipse-shortcut-key  
-    
+  
+## Remplacer le **CTRL + F6** par le **CTRL + Tab** (Switch d'onglets)
+
+- Aller dans ***Windows->Preferences->General->Keys***  
+- Puis, binder les commandes "**Go to Adress**" (In Table Memory) et "**Next Editor**" (In Windows) avec le raccourci **CTRL + Tab**.  
+      
 ### Editeur  
 - Recherche : **CTRL + H**  
 - Renommage d'une Classe, variable, etc. : **ALT + SHIFT + R** 
@@ -28,10 +33,5 @@ Lien utile : https://dzone.com/articles/effective-eclipse-shortcut-key
 - Lancer les tests JUnit : **ALT + SHIFT + X** puis "**T**"  
 - Lancer les tests JUnit en **Débogage** : **ALT + SHIFT + D** puis "**T**"  
     
-## Remplacer le **CTRL + F6** par le **CTRL + Tab** (Switch d'onglets)#
-
-- Aller dans ***Windows->Preferences->General->Keys***  
-- Puis, binder les commandes "**Go to Adress**" (In Table Memory) et "**Next Editor**" (In Windows) avec le raccourci **CTRL + Tab**.  
-
 
 **[<Back](IDEs) | [<<Home](Home)**
