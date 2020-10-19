@@ -7,4 +7,4 @@
 - Les clefs ssh se trouvent généralement dans le dossier **c:\\users\\[Nom_User]\\.ssh\\.id_rsa**  
 
 
-**[<Back](VersionningManagement-Gitlab) | [<<Home](Home)**
+**[<Back](VersionningManagement) | [<<Home](Home)**
