@@ -10,6 +10,8 @@
 
 [Persistance, ORM, Bases de données](Persistance)
 
+[IDE](IDE)
+
 [Chocolatey](Chocolatey)
 
 [Gestion de projet](ProjectManagement)
