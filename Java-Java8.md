@@ -1,3 +1,4 @@
+**[<Back](Java) | [<<Home](Home)**
 # Java 8 #
 ----------
 
@@ -24,4 +25,4 @@
   ???
 ```
 
-
+**[<Back](Java) | [<<Home](Home)**
