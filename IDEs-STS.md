@@ -42,19 +42,11 @@ Lien utile : https://dzone.com/articles/effective-eclipse-shortcut-key
 
     
 
-## 2. Licence Qualiformed
+## 2. Paramétrage Licence, Copyright
     
-  
-Voici le texte à renseigner :  
-  
-```
-/**
-* Copyright (c) Qualiformed. All rights reserved. See the file "LICENSE" for
-* the full license governing this code.
-*/
-```
+- Preferences>>Java>>Code Style>>Code Templates Puis à droite Comments>>Files et cliquer sur le bouton "Edit".  
 
-![image](uploads/9bc646c4cb570ce64e74c154dcfd8168/image.png)
+![Copyright_config](https://user-images.githubusercontent.com/13339722/96517077-8ad44d00-1268-11eb-9015-e12d82a4e8a2.PNG)
     
   
 ## 3. Coloration syntaxique
