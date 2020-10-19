@@ -10,7 +10,7 @@
 
 [Persistance, ORM, Bases de données](Persistance)
 
-[IDE](IDE)
+[IDEs](IDEs)
 
 [Chocolatey](Chocolatey)
 
