@@ -37,21 +37,17 @@ Lien utile : https://dzone.com/articles/effective-eclipse-shortcut-key
     
 ## 1. Formatage automatique du code et organisation des imports à la sauvegarde
     
-![image](uploads/2591a2470303f0a9223a3988dd4be28c/image.png)
+![Formatage_code_import_auto](https://user-images.githubusercontent.com/13339722/96517754-cfacb380-1269-11eb-96cc-7475dfe7cba6.png)
   
-
-    
-
 ## 2. Paramétrage Licence, Copyright
     
 - Preferences>>Java>>Code Style>>Code Templates Puis à droite Comments>>Files et cliquer sur le bouton "Edit".  
 
 ![Copyright_config](https://user-images.githubusercontent.com/13339722/96517077-8ad44d00-1268-11eb-9015-e12d82a4e8a2.PNG)
-    
-  
+      
 ## 3. Coloration syntaxique
         
-![image](uploads/8fb6ee4f9582400b2af403fb78934474/image.png)
+![Coloration_Syntaxique](https://user-images.githubusercontent.com/13339722/96517806-e5ba7400-1269-11eb-825c-faadef3a2a3a.png)
     
 
 
