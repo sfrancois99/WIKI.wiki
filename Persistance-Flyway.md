@@ -69,6 +69,54 @@ stage('Repair test DB') {
 }
 ```
    
+# Problèmes rencontrés avec Fly Way #
+
+## Problème suite à la modification d'un script sql ##
+  
+Erreur : ERROR: Validate failed: Migration checksum mismatch for migration version  
+
+Pour cela, il faut installer le plugin Fly Way dans Maven.
+  
+### Première configuration du plugin ###
+  
+```
+<plugin>
+    <groupId>org.flywaydb</groupId>
+    <artifactId>flyway-maven-plugin</artifactId>
+    <configuration>
+        <url>jdbc:postgresql://localhost:5432/qlx</url>
+        <user>qlx</user>
+        <password>qlx</password>
+    </configuration>
+</plugin>
+```
+  
+La solution pour résoudre ce problème est d'utiliser la commande **mvn flyway:repair** ou de créer, dans STS, une config Maven comme suit :  
+![image](uploads/f465cb06df8083b636ee6f43c8a8d349/image.png)  
+    
+
+### Autre configuration du plugin via un fichier de configuration src/main/resources/flyway-localdb.conf ###
+Cette solution est beaucoup plus flexible.  
+
+Fichier **src/main/resources/flyway-localdb.conf** :  
+Contenu :
+```
+flyway.url=jdbc:postgresql://localhost:5432/nom_application
+flyway.user=user_login
+flyway.password=user_password
+```
+
+Pom.xml :  
+```
+<plugin>
+    <groupId>org.flywaydb</groupId>
+    <artifactId>flyway-maven-plugin</artifactId>
+</plugin>
+```
+  
+Puis dans STS il faut créer une config Maven "**run Configuration**" comme suit :  
+  
+Commande : **-Dflyway.configFiles=src/main/resources/flyway-localdb.conf flyway:repair**  
 
     
 [home](../Home)  |  [<<Back](./)
