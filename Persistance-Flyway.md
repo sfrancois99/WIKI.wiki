@@ -21,9 +21,9 @@
 <properties>
     ...
     <!-- Properties are prefixed with flyway. -->
-    <flyway.url>jdbc:postgresql://localhost:5432/qlx</flyway.url>
-    <flyway.user>qlx</flyway.user>
-    <flyway.password>qlx</flyway.password>
+    <flyway.url>jdbc:postgresql://localhost:5432/nom_application</flyway.url>
+    <flyway.user>user_login</flyway.user>
+    <flyway.password>user_password</flyway.password>
     ...
 </properties>
 ...
@@ -84,9 +84,9 @@ Pour cela, il faut installer le plugin Fly Way dans Maven.
     <groupId>org.flywaydb</groupId>
     <artifactId>flyway-maven-plugin</artifactId>
     <configuration>
-        <url>jdbc:postgresql://localhost:5432/qlx</url>
-        <user>qlx</user>
-        <password>qlx</password>
+        <url>jdbc:postgresql://localhost:5432/nom_application</url>
+        <user>user_login</user>
+        <password>user_password</password>
     </configuration>
 </plugin>
 ```
