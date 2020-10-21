@@ -1,0 +1,74 @@
+# Configuration et utilisation Fly Way #
+
+**FlyWay** est un outil de versionning et migration de Bases de Données.  
+
+## Configuration de FlyWay dans Maven
+    
+```
+<dependencies>
+    ...
+    <dependency>
+	<groupId>org.flywaydb</groupId>
+	<artifactId>flyway-core</artifactId>
+    </dependency>
+    ...
+</dependencies>
+```
+  
+## Configuration du plugin FlyWay dans Maven ##
+    
+```
+<properties>
+    ...
+    <!-- Properties are prefixed with flyway. -->
+    <flyway.url>jdbc:postgresql://localhost:5432/qlx</flyway.url>
+    <flyway.user>qlx</flyway.user>
+    <flyway.password>qlx</flyway.password>
+    ...
+</properties>
+...
+<plugin>
+    <groupId>org.flywaydb</groupId>
+    <artifactId>flyway-maven-plugin</artifactId>
+    <configuration>
+        <url>${flyway.url}</url>
+        <user>${flyway.user}</user>
+        <password>${flyway.password}</password>
+    </configuration>
+</plugin>
+```
+  
+## Configuration pour le CI (Jenkins)
+
+### Connexion à une BD externe : configuration dans le fichier **flyway-testdb.conf**
+
+- Créer un fichier de configuration spécifique, dans le cadre du CI, pour pointer sur une base de données externe.  
+  
+Nom du fichier : **flyway-testdb.conf** à placer dans **nom_projet/src/main/resources/**
+  
+Contenu :
+```
+flyway.url=jdbc:postgresql://nom_serveur:5444/nom_application
+flyway.user=user_login
+flyway.password=user_password
+```
+
+### Mise à jour des schémas de la BD : configuration dans **jenkinsfile**
+
+- Pour mettre à jour les schémas de la BD il faut utiliser la commande **repair** du plugin de flyway.  
+- /!\ Attention ! Il est très important de se placer dans le dossier **'nom_projet'** avant de lancer la commande.  
+  
+Configuration dans **jenkinsfile** :  
+```
+stage('Repair test DB') {
+    steps {
+        dir ('nom_projet') {
+            bat 'mvn -Dflyway.configFiles=src/main/resources/flyway-testdb.conf flyway:repair'
+        }
+    }
+}
+```
+   
+
+    
+[home](../Home)  |  [<<Back](./)
