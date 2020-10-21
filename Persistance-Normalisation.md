@@ -1,11 +1,20 @@
 # Les Formes Normales
 
+## Normalisation  
+https://www.youtube.com/watch?v=xK7WvzlFrzw
+
+- Correspond au processus d'organiser les données afin de limiter les redondances, divisant une table en plusieurs, et en les reliant entre elles par des clés primaires et étrangères.  
+- L'objectif est d'isoler les données afin que l'ajout, la suppression ou la modification d'un champ puisse se faire sur une seule table et se propager au reste de la base via les relations.  
+    
 ## 1ère Forme Normale **1FN**
   
-- Une relation est **1FN** si elle possède une clé et dont tous les attribut sont **atomiques** (non décomposables).  
-  Exemple : La relation PERSONNE (**_id_personne_**, nom, prenom, genre) respecte 1FN. 
-- Un attribut ne peut pas être un ensemble de valeurs.  
-  Exemple : La relation PERSONNE2 (**_Id_personne_**, Nom_prenom, genre) ne respecte pas 1FN car l'attribut **Nom_prenom** n'est **pas atomique** et doit être décomposé en 2 attributs Nom et Prenom.  
+- A un instant donné dans une entité, pour un individu, un attribut ne peut prendre qu'une valeur et non pas un ensemble ou une liste de valeurs.  
+  Si un attribut prend plusieurs valeurs, alors ces valeurs doivent faire l'objet d'une entité supplémentaire qui sera associée avec la première.  
+Exemple : La relation PERSONNE (**_id_personne_**, nom, prenom, nom_organisme, adresse_organisme) ne respecte pas 1FN car une personne peut travailler dans plusieurs organismes. Les attributs organisme et fonction peuvent être une liste de valeurs. Il faudra créer une entité ORGANISME(**_id_organisme_**, nom, adresse, etc.) dont la clé id_organisme sera une clé étrangère dans l'entité PERSONNE (**_id_personne_**, nom, prenom, id_organisme);
+
+
+### Attention aux mauvais exemples !
+  Exemple : La relation PERSONNE2 (**_Id_personne_**, Nom_prenom, num_secu, genre) respecte 1FN car les attributs **Nom_prenom** et **num_secu** bien que décomposables (l'un en Nom et Prenom, l'autre en .  
 
 ## 2ème Forme Normale **2FN**
 - Une relation est **2FN** si :  
