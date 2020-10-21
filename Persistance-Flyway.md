@@ -1,4 +1,6 @@
-# Configuration et utilisation Fly Way #
+**[<Back](Persistance) | [<<Home](Home)**
+
+# Configuration et utilisation Fly Way
 
 **FlyWay** est un outil de versionning et migration de Bases de Données.  
 
@@ -119,4 +121,4 @@ Puis dans STS il faut créer une config Maven "**run Configuration**" comme suit
 Commande : **-Dflyway.configFiles=src/main/resources/flyway-localdb.conf flyway:repair**  
 
     
-[home](../Home)  |  [<<Back](./)
+**[<Back](Persistance) | [<<Home](Home)**
