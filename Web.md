@@ -4,4 +4,6 @@
 
 [API, REST, Web services](Web-API)
 
+[OpenAPI, Swagger](Web-OpenAPI)
+
 **[<<Home](Home)**
