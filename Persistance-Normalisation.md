@@ -12,6 +12,7 @@
   - Elle est 1FN.  
   - Si tout attribut n'appartenant pas à la clé ne dépend pas d'une partie de la clé.  
   - Dit autrement : Un attribut non clé ne dépend pas d’une partie de la clé mais de toute la clé.  
+  - Dit encore autrement : L'identifiant peut être composé de plusieurs attributs mais les autres attributs de l'entité doivent dépendre de **l'identifiant en entier** (et non pas une partie de cet identifiant).   
 
 Exemple : La relation R ( **_a1, a2, a3_**, a4, a5, a6) n'est pas 2FN si a5 ne dépend que de a2.  
 
