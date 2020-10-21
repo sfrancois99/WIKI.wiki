@@ -3,9 +3,9 @@
 ## 1. 1ère Forme Normale **1FN**
   
 - Une relation est **1FN** si elle possède une clé et dont tous les attribut sont **atomiques** (non décomposables).  
-  Exemple : PERSONNE (**_Id_personne_**, Nom, Prenom, Age).  
-- Un attribut ne peut pas être un ensemble de valeurs.
-  Contre Exemple : PERSONNE (**_Id_personne_**, Nom_prenom, Age). l'attribut **Nom_prenom** n'est **pas atomique** et doit être décomposé en 2 attributs Nom et Prenom pour respecter 1FN.  
+  Exemple : La relation PERSONNE (**_id_personne_**, nom, prenom, age) respecte 1FN. 
+- Un attribut ne peut pas être un ensemble de valeurs.  
+  Contre Exemple : La relation PERSONNE2 (**_Id_personne_**, Nom_prenom, Age) ne respecte pas 1FN car l'attribut **Nom_prenom** n'est **pas atomique** et doit être décomposé en 2 attributs Nom et Prenom.  
 
 ## 2. 2ème Forme Normale **2FN**
 - Une relation est **2FN** si :  
