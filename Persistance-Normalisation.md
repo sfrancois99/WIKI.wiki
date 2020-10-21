@@ -23,5 +23,7 @@ Corollaire : Une relation ayant **une clé** formée d’un **seul attribut** es
   - Elle est 2FN.  
   - Si tous les attributs non clé dépendent directement de la clé.  
   - Dit autrement : Si tout les attribut non clé ne dépendent pas d'un attribut non clé.  
-    
+  
+Exemple : La relation R ( **_a1, a2, a3_**, a4, a5, a6) n'est pas 3FN si a6 dépend de a4.  
+  
 **[<Back](Persistance) | [<<Home](Home)**
