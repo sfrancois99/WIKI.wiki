@@ -11,13 +11,11 @@ Lien : https://thoughts-on-java.org/entity-mappings-introduction-jpa-fetchtypes
   
 Toutes les implémentations de JPA doivent suivre ces règles pour être conformes.  
 
-## 2.   
+## 2. **Criteria Queries** Using JPA Metamodel   
   
-### 2.1 ...
+See : https://www.baeldung.com/hibernate-criteria-queries-metamodel  
+Related to **hibernate-jpamodelgen**.  
 
-- ...  
-  
-### 2.2 ...
 
 
 **[<Back](Persistance) | [<<Home](Home)**
