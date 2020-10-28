@@ -10,7 +10,7 @@ Lien utile : https://www.jetbrains.com/help/idea/mastering-keyboard-shortcuts.ht
 ### Editeur  
 - Recherche :   
 - Renommage d'une Classe, variable, etc. :  
-- Find usage :  
+- Find usage : `Alt + F7`  
 - Switcher avec le dernier onglet : **CTRL + Tab**.  
 - Suppression d'une ligne :   
 - Dupliquer une ligne : **CTRL + D**.  
