@@ -11,12 +11,11 @@ Lien utile : https://www.jetbrains.com/help/idea/mastering-keyboard-shortcuts.ht
 - Recherche :   
 - Renommage d'une Classe, variable, etc. :  
 - Find usage : **`Alt + F7`**  
-- Switcher avec le dernier onglet : **CTRL + Tab**.  
-- Suppression d'une ligne :   
-- Dupliquer une ligne : **CTRL + D**.  
-- Commenter une ligne : **CTRL + /** (C'est le '/' du pavé numérique).  
-- Réorganisation des imports : **Ctrl + Alt + O**.  
-- Re-formattage du code : **Ctrl + Alt + L**.  
+- Switcher avec le dernier onglet : **`CTRL + Tab`**.  
+- Suppression d'une ligne (Perso) : **`CTRL + D`**.  
+- Commenter une ligne : **`CTRL + /`** (C'est le '/' du pavé numérique).  
+- Réorganisation des imports : **`Ctrl + Alt + O`**.  
+- Re-formattage du code : **`Ctrl + Alt + L`**.  
 - MAJUSCULES :   
 - MINUSCULES :   
     
