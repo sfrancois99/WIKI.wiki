@@ -7,6 +7,6 @@
 
 ## 2. Configuration "**application.properties**"
 
-[Spring : Externalized Configuration]'https://docs.spring.io/spring-boot/docs/1.0.0.RC5/reference/html/boot-features-external-config.html)
+[Spring : Externalized Configuration](https://docs.spring.io/spring-boot/docs/1.0.0.RC5/reference/html/boot-features-external-config.html)
 
 **[<<Home](Home)**
