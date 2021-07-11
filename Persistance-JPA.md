@@ -12,9 +12,10 @@ Lien : https://thoughts-on-java.org/entity-mappings-introduction-jpa-fetchtypes
 Toutes les implémentations de JPA doivent suivre ces règles pour être conformes.  
 
 Si l'on veut modifier la stratégie de récupération, il faut le préciser :  
-`
-1 | @ManyToOne(fetch = FetchType.LAZY)
-2 | private Post post;
+
+`java
+@ManyToOne(fetch = FetchType.LAZY)  
+private Post post;  
 `
 	
 
