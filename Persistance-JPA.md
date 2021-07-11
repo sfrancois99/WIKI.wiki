@@ -18,7 +18,7 @@ Si l'on veut modifier la stratégie de récupération, il faut le préciser :
 private Post post;  
 ```
 	
-Reflexions diverses sur les stratégies de récupération des relations :  
+### Reflexions diverses sur les stratégies de récupération des relations :  
 - https://vladmihalcea.com/the-best-way-to-handle-the-lazyinitializationexception/
 
 
