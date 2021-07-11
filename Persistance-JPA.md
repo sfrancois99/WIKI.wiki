@@ -13,10 +13,10 @@ Toutes les implémentations de JPA doivent suivre ces règles pour être conform
 
 Si l'on veut modifier la stratégie de récupération, il faut le préciser :  
 
-`java
+```java
 @ManyToOne(fetch = FetchType.LAZY)  
 private Post post;  
-`
+```
 	
 
 ## 2. **Criteria Queries** Using JPA Metamodel   
