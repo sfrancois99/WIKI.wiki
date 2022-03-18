@@ -8,15 +8,17 @@ Raccourcis dans Eclipse : ***File->Settings/Preferences***
 Lien utile : https://www.jetbrains.com/help/idea/mastering-keyboard-shortcuts.html  
   
 ### Editeur  
-- Recherche :   
-- Renommage d'une Classe, variable, etc. :  
-- Find usage : **`Alt + F7`**  
+- Recherche : **`Ctrl + Shift + F`** ou **`Shift, Shift`** ou **`Ctrl + N`**  
+- Renommage d'une Classe, variable, etc. :  **`Shift + F6`** 
+- Find usage : **`Alt + F7`** ou **`CTRL + Clic`**    
+- Find implementations : **`CTRL + Alt + Clic`**  
+- Favoris : **`Alt + 2`**  
 - Switcher avec le dernier onglet : **`CTRL + Tab`**.  
 - Suppression d'une ligne (Perso) : **`CTRL + D`**.  
 - Commenter une ligne : **`CTRL + /`** (C'est le '/' du pavé numérique).  
 - Réorganisation des imports : **`Ctrl + Alt + O`**.  
 - Re-formattage du code : **`Ctrl + Alt + L`**.  
-- MAJUSCULES :   
+- MAJUSCULES : **`Ctrl + Shift + U`**.  
 - MINUSCULES :   
     
 ### Débogage  
