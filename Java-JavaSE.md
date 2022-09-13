@@ -16,7 +16,11 @@
 ### 2.2. Collection
 - List.of(...) attention cela créé une liste immutable.  
 - Arrays.asList(...) attention cela créé une java.util.Arrays$ArrayList et non pas une java.util.ArrayList. On ne peut ni ajouter ni retirer d'élément d'une liste ainsi créée. Si l'on essaye, on aura une java.lang.UnsupportedOperationException.  
+
+#### Méthodes pour instancier une liste
 - Pour instancier une liste sur une seule ligne : **`var maListe = new ArrayList(Arrays.asList(array))`**  
+- https://www.baeldung.com/java-init-list-one-line  
+- https://www.baeldung.com/java-arrays-aslist-vs-new-arraylist  
   
 
 **[<Back](Java) | [<<Home](Home)**
