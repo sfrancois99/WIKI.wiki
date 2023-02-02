@@ -1,4 +1,3 @@
-**[<<Home](Home)**
 
 [REST](REST)
 
