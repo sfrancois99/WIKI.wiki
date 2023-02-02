@@ -3,6 +3,6 @@
 
 [HATEOAS](HATEOAS)
 
-
+[SOA](SOA)
 
 **[<<Home](Home)**
