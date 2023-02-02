@@ -18,4 +18,4 @@
 
 [Gestion de projet](ProjectManagement)
 
-[Principes d'architectures](Architecture)
+[Concepts](Concepts)
