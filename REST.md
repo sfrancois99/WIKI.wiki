@@ -9,6 +9,6 @@ Cela rend les applications REST flexibles et faciles à maintenir, car les modif
 
 ### Liens
 
-[DZone : The Quest for REST ](https://dzone.com/articles/the-quest-for-rest?edition=792391&utm_campaign=&utm_content=The%20quest%20for%20REST&utm_medium=email&utm_source=dzone&utm_term=)
+[DZone : The Quest for REST ](https://dzone.com/articles/the-quest-for-rest?edition=792391&utm_campaign=&utm_content=The%20quest%20for%20REST&utm_medium=email&utm_source=dzone&utm_term=, '_blank')
 
 **[<Architecture](Architecture)**
