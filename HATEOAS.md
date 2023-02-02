@@ -9,6 +9,6 @@ Une API REST type HATEOAS expose des liens d’action (si c’est le bon terme) 
 
 ### Liens
 
-[SOAT blog : HATEOAS ou Hypermedia API](https://blog.soat.fr/2015/05/hateoas-ou-hypermedia-api/)
+[SOAT blog : HATEOAS ou Hypermedia API](https://blog.soat.fr/2015/05/hateoas-ou-hypermedia-api/){:target="_blank" }
 
 **[<Architecture](Architecture)**
