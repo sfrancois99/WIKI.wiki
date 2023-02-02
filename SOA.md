@@ -12,5 +12,6 @@ En utilisant un ESB dans une architecture SOA, les services peuvent être dével
 
 [techno-science.net : Architecture orientée services](https://www.techno-science.net/definition/10795.html)
 
+[Vidéo explication SOA :](https://www.youtube.com/watch?v=UQf0EKgGfa0)
 
 **[<Architecture](Architecture)**
