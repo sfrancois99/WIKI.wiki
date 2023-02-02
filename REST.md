@@ -7,4 +7,8 @@ Cela permet aux clients et aux serveurs de communiquer de manière standardisée
 L'un des principes fondamentaux de REST est la séparation claire entre les données (ressources) et les actions à effectuer sur ces données (verbes HTTP).
 Cela rend les applications REST flexibles et faciles à maintenir, car les modifications apportées à une ressource ne nécessitent pas de modification du client ou du serveur.
 
+### Liens
+
+[DZone : The Quest for REST ](https://dzone.com/articles/the-quest-for-rest?edition=792391&utm_campaign=&utm_content=The%20quest%20for%20REST&utm_medium=email&utm_source=dzone&utm_term=)
+
 **[<Architecture](Architecture)**
