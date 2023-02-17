@@ -12,6 +12,8 @@
 
 [IDEs](IDEs)
 
+[DevOps](DevOps)
+
 [Chocolatey](Chocolatey)
 
 [Gestion du versionning](VersionningManagement)
