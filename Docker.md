@@ -4,7 +4,10 @@ Lancer une image Docker :
 Liste des images disponibles sur l'ordinateur :
 - `docker images`  
 
-Liste des images (conteneurs) encours de fonctionnement :
+Liste des conteneurs disponibles sur l'ordinateur :
+- `docker ps`  
+
+Liste des conteneurs encours de fonctionnement :
 - `docker container ls`  
 
 **[<DevOps](DevOps)**
