@@ -5,13 +5,16 @@ Lancer une image Docker :
 - `docker/getting-started` : the image to use
 
 
-Liste des images disponibles sur l'ordinateur :
+Lister les images disponibles sur l'ordinateur :
  `docker images`  
 
-Liste des conteneurs disponibles sur l'ordinateur :
+Lister les conteneurs disponibles sur l'ordinateur :
  `docker ps`  
 
-Liste des conteneurs encours de fonctionnement :
+Lister les conteneurs encours de fonctionnement :
  `docker container ls`  
+
+Télécharger des images Docker (de Docker Hub) :
+ `docker pull nom_image`  
 
 **[<DevOps](DevOps)**
