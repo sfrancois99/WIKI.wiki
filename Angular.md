@@ -19,15 +19,18 @@ https://blog.angular.io/
 ## 3. Angular Cli
 https://www.npmjs.com/package/@angular/cli  
 
-## 4. Yarn
+## 4. npm
+- Upgrade : `npm install -g npm`  
 
-https://classic.yarnpkg.com/en/docs/cli/
+## 5. Yarn
+
+https://classic.yarnpkg.com/en/docs/cli/  
 
 
-## 4. JavaScript
+## 6. JavaScript
 
 
-## 5. TypeScript
+## 7. TypeScript
 
 
 **[<<Home](Home)**
