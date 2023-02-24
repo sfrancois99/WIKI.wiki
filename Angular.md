@@ -13,9 +13,9 @@ https://blog.angular.io/
 
 
 ## 2. NodeJS
-- Connaitre la version de NodeJS installée : 
-`node -v`
-
+- Connaitre la version de NodeJS installée :  `node -v`  
+- Upgrade avec Chocolatey :  `choco upgrade nodejs -y`  
+    
 ## 3. Angular Cli
 https://www.npmjs.com/package/@angular/cli  
 
