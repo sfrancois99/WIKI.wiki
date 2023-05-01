@@ -1,4 +1,4 @@
-**[<Back](IDEs) | [<<Home](Home)**
+**[<Back](Tools) | [<<Home](Home)**
 
 # NotePad++
   
@@ -16,4 +16,4 @@
     
 
 
-**[<Back](IDEs) | [<<Home](Home)**
+**[<Back](Tools) | [<<Home](Home)**
