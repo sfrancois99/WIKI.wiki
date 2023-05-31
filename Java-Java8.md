@@ -24,5 +24,10 @@
 ```
   ???
 ```
+### 1.2. Les mauvaises pratiques à éviter avec Optional ###
+
+https://dzone.com/articles/avoiding-pitfalls-with-java-optional-common-mistak?edition=816391&utm_campaign=&utm_content=Avoiding%20pitfalls%20with%20Java%20Optional&utm_medium=email&utm_source=dzone&utm_term=
+
+
 
 **[<Back](Java) | [<<Home](Home)**
