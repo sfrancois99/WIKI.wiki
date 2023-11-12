@@ -1,11 +1,11 @@
 # Clean Code
 
-## Unlocking Clean Code: 20 Architectural Tips for Every Developer
+## Déverrouiller du code propre : 20 conseils architecturaux pour chaque développeur  
 Lien Article DZone : https://dzone.com/articles/clean-code-tips?
   
 **Clarity over shortcuts** ... la clarté et la lisibilité doivent toujours primer sur la concision.  
   
-Clean Architecture principles are pivotal for any software developer aiming to produce robust, maintainable, and scalable software. Understanding and implementing these concepts can significantly elevate your programming prowess. Here’s a deeper dive into 20 essential architectural insights:
+Les principes de la Clean Architecture sont essentiels pour tout développeur de logiciels souhaitant produire des logiciels robustes, maintenables et évolutifs. Comprendre et mettre en œuvre ces concepts peut améliorer considérablement vos prouesses en programmation. Voici une plongée plus approfondie dans 20 idées architecturales essentielles :  
 
 1. **La règle de dépendance**: Au cœur de la [Clean Architecture](https://dzone.com/articles/remembering-clean-architecture) se trouve la [règle de dépendance](https://dzone.com/articles/solving-dependency-conflicts-in- maven). Il exige que les dépendances du code source soient toujours pointées vers l’intérieur. Cette direction vers l’intérieur garantit une fondation résiliente, mettant l’accent sur la séparation des préoccupations et favorisant une structure plus maintenable. Des outils comme NDepend ne sont pas seulement pratiques ; ils sont essentiels pour les développeurs passionnés par les contrôles visuels.  
 
