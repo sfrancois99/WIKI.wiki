@@ -20,6 +20,7 @@ REST **API** = REST **Web Service**.
 ## API REST ou Web Service REST
 
 Une API REST est une API qui suit les règles de la spécification REST.  
+Lien : https://dzone.com/refcardz/api-integration-patterns?utm_source=Sailthru&utm_medium=email&utm_campaign=DZone_All_12.27.23_eBlast_DZone_Ref-Card&utm_term=DZone%20-%20All%20Active%20Subscribers
 
 ## REST **RE**presentational **S**tate **T**ransfert
 
