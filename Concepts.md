@@ -6,6 +6,6 @@
 
 [Clean code](CleanCode)
 
-[Design Patterns and others](Design Patterns and others)
+[Design Patterns and others](Design_Patterns_and_others)
 
 **[<<Home](Home)**
