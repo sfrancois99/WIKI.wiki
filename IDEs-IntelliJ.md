@@ -21,18 +21,18 @@ Lien utile : https://www.jetbrains.com/help/idea/mastering-keyboard-shortcuts.ht
 - MAJUSCULES : **`Ctrl + Shift + U`**.  
 - MINUSCULES :   
     
-### Débogage  
+## Débogage  
     
-### Tests JUnit  
+## Tests JUnit  
   
-## 2. Paramétrage Licence, Copyright
+# 2. Configuration
+## 1. Configuration de base de l'IDE pour Java  
     
-
+- [Basic IntelliJ Configuration](https://www.baeldung.com/intellij-basics)  
       
-## 3. Coloration syntaxique
+## 2. Paramétrage Licence, Copyright  
         
-
-    
+   
 # 3. Plugins
     
 ## 1. Test, JUnit
