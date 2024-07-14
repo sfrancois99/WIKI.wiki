@@ -28,6 +28,18 @@ switch (args[0]) {
     default -> System.out.println("Parameter is unknown");  
 };
 ```
+### 3.1 Mot clé "yield
+Dans une switch Expression, le mot clé "yield" fait un return.  
+```java
+String message = switch (number) {
+    case ONE:
+        yield "Got a 1";
+    case TWO:
+        yield "Got a 2";
+    default:
+        yield "More than 2";
+};
+```
 
 ## 4. Amélioration de la stacktrace
 
