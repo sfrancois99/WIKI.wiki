@@ -13,7 +13,7 @@
 ## 2. Les Text Blocks
 - Depuis Java 15, il est possible d'écrire des blocs de texte sur plusieurs lignes en les encadrant par 3 doubles quotes.  
 Exemple :  
-```java:
+```java
 String example = """  
      Example text""";
 ```
@@ -21,7 +21,7 @@ String example = """
 ## 3. La "Switch Expression"
 - En utilisant la "Switch Expression" (ajout d'une flêche ->) , plus besoin de rajouter le break; à la fin de chaque case.  
 Exemple :  
-```java:
+```java
 switch (args[0]) {  
     case "A" -> System.out.println("Parameter is A");  
     case b -> System.out.println("Parameter is b");  
