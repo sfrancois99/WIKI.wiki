@@ -10,15 +10,21 @@
 - Il n'existe pas de constructeur vide par défaut.  
 - Pas besoin de redéfinir manuellement equals(), hashcode() ni toString()  
 
+## 2. Les Text Blocks
+- Depuis Java 15, il est possible d'écrire des blocs de texte sur plusieurs lignes en les encadrant par 3 doubles quotes.  
+Exemple :  
+`String example = """`
+     `Example text""";`
 
-
-## 2. 
-
-
-
-## 3. 
-
-
+## 3. La "Switch Expression"
+- En utilisant la "Switch Expression" (ajout d'une flêche ->) , plus besoin de rajouter le break; à la fin de chaque case.  
+Exemple :  
+final String b = "B";
+`switch (args[0]) {`
+    `case "A" -> System.out.println("Parameter is A");`
+    `case b -> System.out.println("Parameter is b");`
+    `default -> System.out.println("Parameter is unknown");`
+`};`
 
 ## 4. Amélioration de la stacktrace
 
