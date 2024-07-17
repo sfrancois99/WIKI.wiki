@@ -4,6 +4,6 @@
 
 [IntelliJ](IDEs-IntelliJ)
 
-[IntelliJ](IDEs-VScode)
+[Visual Studio Code](IDEs-VScode)
 
 **[<<Home](Home)**
