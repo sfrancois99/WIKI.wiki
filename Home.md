@@ -1,6 +1,6 @@
 # Welcome to the WIKI !
 
-[Front](Angular)
+[Front](Front)
 
 [Java](Java)
 
