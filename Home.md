@@ -1,6 +1,6 @@
 # Welcome to the WIKI !
 
-[Angular/NodeJS/JavaScript/TypeScript](Angular)
+[Front](Angular)
 
 [Java](Java)
 
