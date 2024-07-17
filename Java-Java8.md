@@ -5,6 +5,7 @@
 # Voici quelques exemples concrets d'utilisation des nouveautés de Java8. #
   
 * Voici un site avec moult exemples : http://www.concretepage.com/java/jdk-8/    
+* Autre site (DZone) : https://dzone.com/articles/your-guide-to-java-streams-tutorials-and-articles  
   
 ## 1. stream() : ##
   
