@@ -22,6 +22,11 @@ https://www.npmjs.com/package/@angular/cli
 ## 4. npm
 - Upgrade : `npm install -g npm`  
 
+### 4.1. cas d'erreurs
+Erreur : _Error with http(s) request: Error: self signed certificate in certificate chain_
+=> lancer la commande `npm set strict-ssl false` et relancer la commande d'installation.  
+Optionnellement, suite à l'installation, lancer la commande `npm set strict-ssl true` pour ré-activer La validation ssl de npm.  
+
 ## 5. Yarn
 
 https://classic.yarnpkg.com/en/docs/cli/  
